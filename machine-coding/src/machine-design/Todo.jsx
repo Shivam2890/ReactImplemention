@@ -12,6 +12,9 @@ const Todo = () => {
     const [show, setShow] = useState(false)
     const [editId, setEditId] = useState(null)
 
+    const total = todo.length
+    const taskCompleted = todo.filter((item) => item.complete === false).length
+    const taskUncompleted = todo.filter((item) => item.complete !== false).length
     const handleAddButton = (e) => {
         if (!text) {
             // alert("type task")
@@ -119,6 +122,12 @@ const Todo = () => {
                 }
 
             </ol >
+
+            <div className='flex gap-5'>
+                <h2>Total Task - {total}</h2>
+                <h2>Completed Task - {taskCompleted} </h2>
+                <h2>Uncompleted Task - {taskUncompleted}</h2>
+            </div>
         </div >
     )
 }
