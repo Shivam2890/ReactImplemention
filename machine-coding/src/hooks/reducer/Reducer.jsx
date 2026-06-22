@@ -2,6 +2,7 @@ import axios from 'axios'
 import React, { useEffect, useReducer, useState } from 'react'
 
 const Reducer = () => {
+    
     const STAGE = {
         FETCH_START: 'state start',
         FETCH_SUCCESSFULL: 'state successfull',

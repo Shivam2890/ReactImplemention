@@ -17,13 +17,16 @@ const counterSlice = createSlice({
         decrement(state) {
             state.count--
         },
-        customAdd(state,actions) {
+        customAdd(state, actions) {
             // console.log(payload,'payload')
             state.count += actions.payload
+        },
+        reset(state) {
+            state.count = 0
         }
     }
 })
 
-export const { increment, decrement, customAdd } = counterSlice.actions
+export const { increment, decrement, customAdd, reset } = counterSlice.actions
 export default counterSlice.reducer
 // export  { counterSlice.actions.increment, counterSlice.actions.decrement }
