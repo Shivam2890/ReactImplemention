@@ -4,20 +4,18 @@ import { customAdd, decrement, increment, reset } from './features/counterSlice'
 import { fetchUsers } from './features/users/userSlice'
 
 const History = () => {
+    const dispatch = useDispatch()
     const count = useSelector((state) => state.counter.count)
 
-    const dispatch = useDispatch()
-
-
     //form the users store
-    const { isLoading, users, err } = useSelector((state) => {
+    const { users, isLoading, err } = useSelector((state) => {
         console.log(state, 'state from the store use in useSelector')
         return state.users // comming form the store
     })
 
     useEffect(() => {
         dispatch(fetchUsers())
-    },[])
+    }, [])
     return (
         <div className='h-screen flex flex-col items-center gap-7 mt-6'>
             <div>RTK</div>
