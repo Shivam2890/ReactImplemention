@@ -7,13 +7,19 @@ import History from './hooks/History'
 import Demo from './customHooks/Demo'
 import Crud from './machine-design/Crud'
 import ListCrud from './machine-design/ListCrud'
+import Custom from './customHooks/Custom'
+import CrudTwo from './machine-design/CrudTwo'
+import CrudThree from './machine-design/CrudThree'
+
 
 const App = () => {
   return (
     <div>
       {/* <Todo /> */}
       {/* <Crud /> */}
-      <ListCrud />
+      {/* <ListCrud /> */}
+      {/* <CrudTwo /> */}
+      <CrudThree />
       {/* <State /> */}
       {/* <Reducer /> */}
       {/* <CartReducer /> */}
@@ -21,6 +27,7 @@ const App = () => {
       {/** RTK*/}
       {/* <History /> */}
       {/* <Demo /> */}
+      {/* <Custom /> */}
     </div>
   )
 }
