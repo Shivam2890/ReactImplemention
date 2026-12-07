@@ -12,6 +12,7 @@ import CrudTwo from './machine-design/CrudTwo'
 import CrudThree from './machine-design/CrudThree'
 import ThemeProvider from './context/ThemeProvider'
 import Home from './context/Home'
+import StarRating from './machine-design/StarRating'
 
 
 
@@ -35,9 +36,11 @@ const App = () => {
 
       {/* Custom Hooks */}
 
-      <ThemeProvider>
+      {/* <ThemeProvider>
         <Home />  
-      </ThemeProvider>
+      </ThemeProvider> */}
+
+      <StarRating />
 
     </div>
   )

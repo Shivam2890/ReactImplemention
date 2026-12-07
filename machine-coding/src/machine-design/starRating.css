@@ -1,0 +1,12 @@
+.star{
+    display: flex;
+    gap: 4px;
+    font-size: 39px;
+    padding: 30px;
+}
+.active{
+    color: gold;
+}
+.inactive{
+    color: grey;
+}
