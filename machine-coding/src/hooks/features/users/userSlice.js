@@ -9,7 +9,7 @@ export const fetchUsers = createAsyncThunk("users/fetchUsers", async () => {
     } catch (err) {
         return 'Failed to load the api of user'
     }
-})
+})  
 
 // { type: "users/fetchUsers/pending" }
 // { type: "users/fetchUsers/full" }

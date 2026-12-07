@@ -1,0 +1,14 @@
+.app {
+  min-height: 100vh;
+  padding: 30px;
+  transition: 0.3s ease;
+}
+
+.dark {
+  background-color: black;
+  color: aliceblue;
+}
+.light {
+  background-color: aliceblue;
+  color: black;
+}

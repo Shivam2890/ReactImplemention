@@ -1,5 +1,8 @@
 import { createSlice } from '@reduxjs/toolkit';
 
+//1 create slice
+//2 create store
+
 const initialState = {
     count: 0
 }

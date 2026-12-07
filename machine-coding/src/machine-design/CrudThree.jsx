@@ -5,6 +5,7 @@ const CrudThree = () => {
     const [data, setData] = useState([])
     const [name, setName] = useState("")
     const [isId, setIsId] = useState(null)
+    const [search, setSearch] = useState(null)
     const fetchData = async () => {
         const fetch = await axios.get('https://dummyjson.com/user')
         setData(fetch.data.users)
@@ -52,6 +53,12 @@ const CrudThree = () => {
                     onClick={isId ? handleUpdate : handleAdd}>{`${isId ? 'Update' : 'Add'}`}
                 </button>
             </div>
+
+            <div className='mt-4 mb-3'>
+                <input type="text" placeholder='Search' />
+                <button>Search</button>
+            </div>
+
             {data.map((item) => {
                 return (
                     <div key={item.id}>
@@ -59,7 +66,7 @@ const CrudThree = () => {
                             <li>{item.id}</li>
                             <li>{item.firstName}</li>
 
-                            <div>
+                            <div className='flex gap-5'>
                                 <button onClick={() => handleEdit(item.id)}>Edit</button>
                                 <button onClick={() => handleDelete(item.id)}>Delete</button>
                             </div>

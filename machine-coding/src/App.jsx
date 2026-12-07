@@ -10,6 +10,8 @@ import ListCrud from './machine-design/ListCrud'
 import Custom from './customHooks/Custom'
 import CrudTwo from './machine-design/CrudTwo'
 import CrudThree from './machine-design/CrudThree'
+import DardMode from './context/DardMode'
+import ThemeProvider from './context/ThemeProvider'
 
 
 const App = () => {
@@ -19,7 +21,7 @@ const App = () => {
       {/* <Crud /> */}
       {/* <ListCrud /> */}
       {/* <CrudTwo /> */}
-      <CrudThree />
+      {/* <CrudThree /> */}
       {/* <State /> */}
       {/* <Reducer /> */}
       {/* <CartReducer /> */}
@@ -28,6 +30,13 @@ const App = () => {
       {/* <History /> */}
       {/* <Demo /> */}
       {/* <Custom /> */}
+
+      {/* Custom Hooks */}
+
+      <ThemeProvider>
+        <DardMode />
+      </ThemeProvider>
+
     </div>
   )
 }
