@@ -1,12 +1,14 @@
-.star{
-    display: flex;
-    gap: 4px;
-    font-size: 39px;
-    padding: 30px;
+.main {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  font-size: 49px;
+  padding: 39px;
 }
-.active{
-    color: gold;
+
+.active {
+  color: gold;
 }
-.inactive{
-    color: grey;
+.inactive {
+  color: honeydew;
 }
