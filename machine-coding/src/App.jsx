@@ -14,6 +14,7 @@ import ThemeProvider from './context/ThemeProvider'
 import Home from './context/Home'
 import StarRating from './machine-design/StarRating'
 import Accordian from './machine-design/Accordian'
+import AccordianMulti from './machine-design/AccordianMulti'
 
 
 
@@ -42,7 +43,8 @@ const App = () => {
       </ThemeProvider> */}
 
       {/* <StarRating /> */}
-      <Accordian />
+      {/* <Accordian /> */}
+      <AccordianMulti />
 
     </div>
   )

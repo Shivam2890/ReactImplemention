@@ -15,7 +15,7 @@ const questions = [
 ]
 
 const Accordian = () => {
-    const [open, setOpen] = useState(null)
+    const [open, setOpen] = useState([null])
     return (
         <div className='main'>
             {questions.map((item) => (

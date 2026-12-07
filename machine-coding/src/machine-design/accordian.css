@@ -1,12 +1,26 @@
 .main {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  padding: 10px;
-  border: 3px solid red;
+  max-width: 600px;
+  margin: 50px auto;
+  pad: 10px;
 }
 
 .acc {
-    padding: 20px;
-    border: 5px solid green;
-}   
+  border: 1px solid whitesmoke;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.acc h2 {
+  padding: 15px;
+  margin: 0;
+  cursor: pointer;
+  background-color: #f5f5f5;
+}
+
+.acc p {
+  padding: 15px;
+  margin: 0;
+}
