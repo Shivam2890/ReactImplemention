@@ -13,6 +13,7 @@ import CrudThree from './machine-design/CrudThree'
 import ThemeProvider from './context/ThemeProvider'
 import Home from './context/Home'
 import StarRating from './machine-design/StarRating'
+import Accordian from './machine-design/Accordian'
 
 
 
@@ -40,7 +41,8 @@ const App = () => {
         <Home />  
       </ThemeProvider> */}
 
-      <StarRating />
+      {/* <StarRating /> */}
+      <Accordian />
 
     </div>
   )
