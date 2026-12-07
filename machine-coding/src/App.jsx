@@ -10,8 +10,10 @@ import ListCrud from './machine-design/ListCrud'
 import Custom from './customHooks/Custom'
 import CrudTwo from './machine-design/CrudTwo'
 import CrudThree from './machine-design/CrudThree'
-import DardMode from './context/DardMode'
 import ThemeProvider from './context/ThemeProvider'
+import Home from './context/Home'
+
+
 
 
 const App = () => {
@@ -34,7 +36,7 @@ const App = () => {
       {/* Custom Hooks */}
 
       <ThemeProvider>
-        <DardMode />
+        <Home />  
       </ThemeProvider>
 
     </div>

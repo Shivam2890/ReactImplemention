@@ -1,12 +1,18 @@
-import React, { createContext, useState } from 'react'
+import React, { createContext, useEffect, useState } from 'react'
 
 export const ThemeContext = createContext(null)
 
 const ThemeProvider = ({ children }) => {
 
-    const [theme, setTheme] = useState(false)
+    const [dark, setDark] = useState(() => {
+        return JSON.parse(localStorage.getItem("theme") ?? false )
+    })
+
+    useEffect(() => {
+        localStorage.setItem("theme", JSON.stringify(dark))
+    }, [dark])
     return (
-        <ThemeContext.Provider value={{ theme, setTheme }}>
+        <ThemeContext.Provider value={{ dark, setDark }}>
             {children}
         </ThemeContext.Provider>
     )
