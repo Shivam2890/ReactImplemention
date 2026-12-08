@@ -15,6 +15,7 @@ import Home from './context/Home'
 import StarRating from './machine-design/StarRating'
 import Accordian from './machine-design/Accordian'
 import AccordianMulti from './machine-design/AccordianMulti'
+import Pagination from './machine-design/Pagination'
 
 
 
@@ -44,7 +45,8 @@ const App = () => {
 
       {/* <StarRating /> */}
       {/* <Accordian /> */}
-      <AccordianMulti />
+      {/* <AccordianMulti /> */}
+      <Pagination />
 
     </div>
   )
